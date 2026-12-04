@@ -49,7 +49,7 @@ variables:
   # binaries embed the standard library, so this Go is what users run.
   BASE_GO_VERSION: "1.2.0"
   # Test matrix bounds, see test:acceptance.
-  TF_VERSION_LATEST: "1.17.1"
+  TF_VERSION_LATEST: "1.17.3"
   # Vault: JWT role of the release jobs (terragrunt-live prd/security/
   # vault-jwt-auth). Its own variable, like COSIGN_VAULT_ROLE: the wbyc group
   # variable VAULT_AUTH_ROLE would override a YAML VAULT_AUTH_ROLE.
@@ -124,7 +124,7 @@ test:acceptance:
   parallel:
     matrix:
       - LISTMONK_VERSION: ["v5.1.0", "v6.2.0"]
-        TF_VERSION: ["1.13.5", "1.17.1"]
+        TF_VERSION: ["1.13.5", "1.17.3"]
   script:
     - export TF_ACC_TERRAFORM_PATH="$(scripts/install-terraform.sh)"
     - scripts/listmonk-test-server.sh
