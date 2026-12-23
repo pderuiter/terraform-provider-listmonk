@@ -47,7 +47,7 @@ variables:
   # at least the toolchain line in go.mod: the job image's GOTOOLCHAIN=local
   # makes an older one fail instead of downloading another toolchain. Release
   # binaries embed the standard library, so this Go is what users run.
-  BASE_GO_VERSION: "1.2.0"
+  BASE_GO_VERSION: "1.4.0"
   # Test matrix bounds, see test:acceptance.
   TF_VERSION_LATEST: "1.17.3"
   # Vault: JWT role of the release jobs (terragrunt-live prd/security/
